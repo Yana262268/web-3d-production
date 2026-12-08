@@ -1,0 +1,4 @@
+interface:
+  display_name: "交互式网页 3D 制作"
+  short_description: "按参考图完成 Blender 建模、GLB 导出、网页交互与实机验收"
+  default_prompt: "使用 $web-3d-production，按参考图制作可交互的网页 3D 模型或场景，先检查工程和工具，再完成制作、验证与交付。"
